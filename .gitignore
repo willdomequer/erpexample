@@ -1,0 +1,44 @@
+# java产生文件
+*.class
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.ear
+bin
+
+# 解决各类编辑器自动产生的文件
+.svn
+.myeclipse
+.classpath
+.mymetadata
+.myumldata
+.project
+.settings
+*.iml
+.idea/
+*.ipr
+*.iws
+/out
+/target/
+logs/
+.idea_modules/
+atlassian-ide-plugin.xml
+.DS_Store
+.factorypath
+settings.json
+
+# 解决maven产生的文件
+target/
+**/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
